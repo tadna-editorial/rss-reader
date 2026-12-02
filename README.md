@@ -54,7 +54,3 @@ This project's source code is licensed under the MIT License. See `LICENSE`.
 El contenido de los artículos de Tadna no está incluido en esta licencia; todos los derechos reservados.
 
 The content of Tadna articles is not included in this license; all rights reserved.
-
-
-
-
