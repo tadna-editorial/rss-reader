@@ -2,6 +2,7 @@
     "name": "tadna-editorial/rss-reader",
     "description": "A lightweight PHP RSS/Atom reader for Tadna.",
     "type": "project",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "ext-curl": "*",
@@ -12,3 +13,4 @@
         "test": "php tests/run.php"
     }
 }
+
