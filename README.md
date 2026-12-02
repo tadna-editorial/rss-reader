@@ -46,3 +46,15 @@ The reader writes JSON to standard output, errors to standard error and returns 
 RSS 2.0, RSS 1.0 and Atom are supported. HTML is removed from summaries and output is escaped in the web view. HTTPS certificate validation remains enabled. Redirects are limited to the configured feed/edition hosts; downloads are bounded by size and time. DTDs and XML entity declarations are rejected.
 
 This repository contains only the reader and public project metadata. It does not contain the website source, article archive, account credentials or subscriber information.
+
+## License
+
+This project's source code is licensed under the MIT License. See `LICENSE`.
+
+El contenido de los artículos de Tadna no está incluido en esta licencia; todos los derechos reservados.
+
+The content of Tadna articles is not included in this license; all rights reserved.
+
+
+
+
